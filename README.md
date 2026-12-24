@@ -42,7 +42,10 @@ settings. No img2img image conditioning is applied.
 
 ## Install
 
-Clone this repository into Forge Neo's `extensions` directory:
+In Forge Neo, open **Extensions → Install from URL**, paste
+`https://github.com/a-l-e-x-d-s-9/forge-metadata-replay.git` and click **Install**.
+
+For a manual installation, run this command from the Forge Neo root directory.
 
 ```sh
 git clone https://github.com/a-l-e-x-d-s-9/forge-metadata-replay.git extensions/forge-metadata-replay
@@ -108,3 +111,7 @@ Tests cover queue round-trips, deduplication, reordering, live merge, pause,
 interrupt, navigation, per-entry batch counts, seed behavior, failed models, and
 per-image gallery metadata. `tests/browser_smoke.py` exercises a running isolated
 Forge server; its default port is 17866 rather than the live UI.
+
+## License
+
+[MIT](LICENSE).
